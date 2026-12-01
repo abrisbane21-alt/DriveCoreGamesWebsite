@@ -10,7 +10,7 @@
 .press-body h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); letter-spacing: -.04em; margin: 0 0 15px; }
 .press-body dt { color: #a4b6c6; font-size: .84rem; }
 .press-body dd { margin: 2px 0 20px; }
-.press-body a { color: #78e5ef; text-decoration: underline; text-underline-offset: .2em; }
+.press-body a:not(.btn) { color: #78e5ef; text-decoration: underline; text-underline-offset: .2em; }
 .press-copy section + section { border-top: 1px solid #293440; margin-top: 32px; padding-top: 32px; }
 .press-copy p, .press-copy ul { color: #ccd6df; line-height: 1.7; margin: 0; }
 .press-copy ul { padding-left: 1.25em; }
@@ -22,3 +22,9 @@ figcaption a, .logo-row a { margin-left: auto; }
 .logo-row { border-top: 1px solid #293440; }
 .logo-row img { width: 44px; }
 @media(max-width: 700px) { .press-body { grid-template-columns: 1fr; gap: 28px; } }
+
+.deadair-cover { position: relative; overflow: hidden; border-radius: 6px; background: #090d10; }
+.deadair-cover img { width: 100%; height: auto; display: block; aspect-ratio: 2.25; object-fit: cover; object-position: center 55%; }
+.deadair-cover h1 { position: absolute; bottom: 7%; left: 5%; margin: 0; font: italic 950 clamp(2.8rem, 8vw, 8rem)/1 Arial, sans-serif; letter-spacing: -.07em; color: white; text-shadow: 0 3px 14px #090d10; }
+.deadair-cover h1 span { color: #ff423d; }
+@media (max-width: 600px) { .deadair-cover img { aspect-ratio: 1.65; } }
