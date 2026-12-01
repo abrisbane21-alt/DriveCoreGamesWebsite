@@ -1,0 +1,24 @@
+.press-cover {
+  padding: clamp(64px, 9vw, 140px) 0;
+  background: linear-gradient(90deg, #040809ee, #04080965), url('/assets/dead-air.jpg') center 45% / cover;
+  border-bottom: 1px solid #36424b;
+}
+.press-cover h1 { font: italic 950 clamp(3.7rem, 10vw, 9rem)/.95 Arial,sans-serif; letter-spacing: -.075em; margin: 0; }
+.press-cover h1 span { color: #ff423d; }
+.press-cover p:not(.eyebrow) { font-size: 1.2rem; margin: 16px 0 24px; }
+.press-body { display: grid; grid-template-columns: minmax(170px, .65fr) minmax(0, 1.55fr); gap: 8%; padding-block: clamp(38px, 6vw, 88px); }
+.press-body h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); letter-spacing: -.04em; margin: 0 0 15px; }
+.press-body dt { color: #a4b6c6; font-size: .84rem; }
+.press-body dd { margin: 2px 0 20px; }
+.press-body a { color: #78e5ef; text-decoration: underline; text-underline-offset: .2em; }
+.press-copy section + section { border-top: 1px solid #293440; margin-top: 32px; padding-top: 32px; }
+.press-copy p, .press-copy ul { color: #ccd6df; line-height: 1.7; margin: 0; }
+.press-copy ul { padding-left: 1.25em; }
+.press-copy li + li { margin-top: 8px; }
+.press-copy figure { margin: 0; }
+.press-copy figure img { display: block; width: 100%; border-radius: 6px; }
+figcaption, .logo-row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; padding: 16px 0; }
+figcaption a, .logo-row a { margin-left: auto; }
+.logo-row { border-top: 1px solid #293440; }
+.logo-row img { width: 44px; }
+@media(max-width: 700px) { .press-body { grid-template-columns: 1fr; gap: 28px; } }
