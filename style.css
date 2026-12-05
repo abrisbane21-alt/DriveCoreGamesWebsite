@@ -64,3 +64,7 @@
 .hero h1, .lockup span { text-transform: none; }
 .hero h1 { font-size: clamp(2rem, 5.5vw, 6.25rem); }
 @media (max-width: 600px) { .hero h1 { font-size: min(10.2vw, 3.8rem); } }
+
+.contact-email { color: #78e5ef; text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.foot-links { flex-wrap: wrap; }
+@media (max-width: 390px) { .nav nav { gap: 8px; flex-wrap: wrap; justify-content: flex-end; } }
