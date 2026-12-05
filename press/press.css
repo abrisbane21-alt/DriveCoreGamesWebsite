@@ -1,10 +1,10 @@
 .press-cover {
   padding: clamp(64px, 9vw, 140px) 0;
-  background: linear-gradient(90deg, #040809ee, #04080965), url('/assets/dead-air.jpg') center 45% / cover;
+  background: linear-gradient(90deg, #040809ee, #04080965), url('/assets/steam/hero.webp') center 45% / cover;
   border-bottom: 1px solid #36424b;
 }
 .press-cover h1 { font: italic 950 clamp(3.7rem, 10vw, 9rem)/.95 Arial,sans-serif; letter-spacing: -.075em; margin: 0; }
-.press-cover h1 span { color: #ff423d; }
+.press-cover h1 img { display: block; width: min(440px, 100%); height: auto; }
 .press-cover p:not(.eyebrow) { font-size: 1.2rem; margin: 16px 0 24px; }
 .press-body { display: grid; grid-template-columns: minmax(170px, .65fr) minmax(0, 1.55fr); gap: 8%; padding-block: clamp(38px, 6vw, 88px); }
 .press-body h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); letter-spacing: -.04em; margin: 0 0 15px; }
@@ -28,3 +28,10 @@ figcaption a, .logo-row a { margin-left: auto; }
 .deadair-cover h1 { position: absolute; bottom: 7%; left: 5%; margin: 0; font: italic 950 clamp(2.8rem, 8vw, 8rem)/1 Arial, sans-serif; letter-spacing: -.07em; color: white; text-shadow: 0 3px 14px #090d10; }
 .deadair-cover h1 span { color: #ff423d; }
 @media (max-width: 600px) { .deadair-cover img { aspect-ratio: 1.65; } }
+
+.steam-assets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 18px; }
+.steam-assets figure:first-child { grid-column: 1 / -1; }
+.steam-assets figure img { aspect-ratio: 16 / 9; height: auto; object-fit: contain; background: #080d15; }
+.steam-assets figcaption { padding-block: 10px; }
+.steam-assets small { display: block; color: #a4b6c6; }
+@media (max-width: 550px) { .steam-assets { grid-template-columns: 1fr; } }
