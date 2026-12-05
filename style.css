@@ -37,8 +37,10 @@
 .field-notes p, .community-copy { color: #bdc7d1; line-height: 1.6; margin: 0; }
 .community { padding: clamp(40px, 6vw, 90px) 0; }
 .community-panel {
-  position: relative;
-  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 32%);
+  align-items: center;
+  gap: clamp(16px, 4vw, 64px);
   overflow: hidden;
   padding: clamp(26px, 5vw, 76px);
   border: 1px solid #294e72;
@@ -46,14 +48,16 @@
   background: radial-gradient(ellipse at 90% 70%, #144177, transparent 55%), linear-gradient(110deg, #0b1423, #0a2447);
 }
 .community-copy { max-width: 43ch; margin: 16px 0 24px; }
-.community-mark { position: absolute; z-index: -1; right: 7%; top: 50%; transform: translateY(-50%) rotate(-6deg); width: 26%; opacity: .7; }
+.community-panel .btn { display: inline-flex; max-width: 100%; }
+.community-mark { justify-self: center; width: min(100%, 365px); transform: rotate(-6deg); opacity: .7; }
 .foot-links { display: flex; align-items: center; gap: 18px; font-size: .85rem; }
 .foot-links a:hover { color: #67edff; }
 @media (max-width: 700px) {
   .field-notes { grid-template-columns: 1fr; }
   .field-notes article, .field-notes article:first-child { padding: 18px 0; }
   .field-notes article + article { border-left: 0; border-top: 1px solid #273442; }
-  .community-mark { right: -8%; width: 46%; opacity: .1; }
+  .community-panel { grid-template-columns: 1fr; }
+  .community-mark { grid-row: 1; justify-self: start; width: 68px; }
   .foot { flex-wrap: wrap; gap: 16px; }
 }
 @media (max-width: 500px) {
